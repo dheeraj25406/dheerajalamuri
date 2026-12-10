@@ -58,11 +58,11 @@ export function Navbar() {
           <a href="#contributions" className="hover:text-[var(--text-strong)] transition-colors">
             Open Source
           </a>
-          <a href="#interests" className="hover:text-[var(--text-strong)] transition-colors">
-            Chess &amp; Guitar
-          </a>
           <a href="#benchmarks" className="hover:text-[var(--text-strong)] transition-colors">
             Benchmarks
+          </a>
+          <a href="#interests" className="hover:text-[var(--text-strong)] transition-colors">
+            Off-Hours
           </a>
         </nav>
 
@@ -169,7 +169,7 @@ export function Footer() {
           </div>
           <p className="text-sm text-[var(--text-muted)] max-w-md leading-relaxed">
             Undergrad at IIIT Bhopal (Class of 2027). Low-level inference kernels,
-            bitemporal agent memory engines, and positional chess analysis.
+            bitemporal agent memory engines, and autonomous reliability systems.
           </p>
         </div>
 

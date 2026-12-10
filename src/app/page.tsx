@@ -57,30 +57,26 @@ export default function Home() {
         </section>
 
         {/* ======================================================== */}
-        {/* CHESS & GUITAR (HUMAN PERSPECTIVES)                      */}
-        {/* ======================================================== */}
-        <section id="interests" className="mb-24 scroll-mt-28">
-          <SectionHeading
-            eyebrow="Human Craft Beyond Code"
-            title="Chess & Guitar"
-            subtitle="Prophylaxis & Improvisation"
-            accentColor="from-amber-400 via-rose-400 to-sky-400"
-          />
-          <FadeReveal delay={0.05} y={12}>
-            <p className="text-[15px] sm:text-base text-[var(--text-body)] -mt-2 mb-6 leading-[1.7] max-w-3xl">
-              Pattern recognition, prophylaxis, and auditory improvisation.
-              The creative disciplines that directly shape how I approach system architecture and debugging.
-            </p>
-          </FadeReveal>
-
-          <HumanPerspectives />
-        </section>
-
-        {/* ======================================================== */}
         {/* ALGORITHMIC BENCHMARKS & SKILLS                          */}
         {/* ======================================================== */}
         <section id="benchmarks" className="mb-24 scroll-mt-28">
           <SkillsAndCompetitive />
+        </section>
+
+        {/* ======================================================== */}
+        {/* OFF-HOURS: CHESS & GUITAR (COMPACT)                      */}
+        {/* ======================================================== */}
+        <section id="interests" className="mb-20 scroll-mt-28">
+          <div className="flex items-baseline justify-between mb-4">
+            <h2 className="text-sm font-mono uppercase tracking-widest text-[var(--text-muted)] font-semibold">
+              Off-Hours · Chess &amp; Guitar
+            </h2>
+            <span className="text-xs font-mono text-[var(--text-muted)] hidden sm:inline">
+              Away from the keyboard
+            </span>
+          </div>
+
+          <HumanPerspectives />
         </section>
 
         {/* ======================================================== */}
@@ -101,7 +97,7 @@ export default function Home() {
               />
               <p className="text-base text-[var(--text-body)] leading-[1.75] font-normal">
                 Whether you are scaling agent state machines, optimizing inference kernels on unified memory,
-                or want to discuss why the Italian Game is the most reliable positional weapon, feel free to reach out.
+                or building resilient backend systems, feel free to reach out.
               </p>
 
               <div className="pt-3 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs sm:text-sm font-mono">

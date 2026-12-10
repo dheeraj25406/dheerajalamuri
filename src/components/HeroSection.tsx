@@ -6,7 +6,7 @@ import HeroGuitar from "@/components/HeroGuitar";
 import { useTheme } from "@/components/ThemeProvider";
 
 const GREETING_SEGMENTS = [
-  { text: "Ssup. ", highlight: false },
+  { text: "Wassup. ", highlight: false },
   { text: "Dheeraj", highlight: true },
   { text: " Here.", highlight: false },
 ];
@@ -17,12 +17,12 @@ const ROTATING_VIBES = [
   "Optimizing LLM KV-caches on Apple Silicon Metal",
   "Engineering bitemporal memory & autonomous agents",
   "OpenCV & Kornia core upstream contributor",
-  "Grinding toward 2000 Rapid Elo & tracking midnight guitar riffs",
+  "LeetCode Knight (1919) · Systems & ML Engineering",
 ];
 
-// Humanized per-character cadence: crisp keystrokes with a natural breath after "Ssup."
+// Humanized per-character cadence: crisp keystrokes with a natural breath after "Wassup."
 const getKeystrokeDelay = (char: string, index: number): number => {
-  if (char === ".") return index < 6 ? 260 : 120;
+  if (char === ".") return index < 9 ? 260 : 120;
   if (char === " ") return 70;
   return 40 + ((index * 19) % 26);
 };
@@ -103,8 +103,8 @@ export default function HeroSection() {
           className={
             seg.highlight
               ? theme === "daylight"
-                ? "bg-gradient-to-r from-amber-600 via-rose-600 to-indigo-600 bg-clip-text text-transparent"
-                : "bg-gradient-to-r from-amber-200 via-rose-200 to-sky-300 bg-clip-text text-transparent"
+                ? "bg-gradient-to-r from-sky-600 via-teal-600 to-emerald-600 bg-clip-text text-transparent"
+                : "bg-gradient-to-r from-emerald-300 via-sky-300 to-violet-300 bg-clip-text text-transparent"
               : ""
           }
         >
@@ -153,7 +153,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 10 }}
             animate={isDoneTyping ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="min-h-[28px] flex items-center gap-2.5 text-sm sm:text-base font-mono text-[var(--accent-sky)]"
+            className="min-h-[28px] flex items-center gap-2.5 text-sm sm:text-base font-mono text-[var(--text-strong)]"
           >
             <span className="text-[var(--accent-amber)] select-none">✦</span>
             <AnimatePresence mode="wait">
@@ -170,7 +170,7 @@ export default function HeroSection() {
             </AnimatePresence>
           </motion.div>
 
-          {/* Main Bio Paragraphs with Smooth Staggered Fade */}
+          {/* Main Bio Paragraph with Smooth Fade */}
           <motion.p
             initial={{ opacity: 0, y: 14, filter: "blur(5px)" }}
             animate={
@@ -188,31 +188,13 @@ export default function HeroSection() {
             engineer bitemporal agent memory engines, and build autonomous reliability state machines.
           </motion.p>
 
-          <motion.p
-            initial={{ opacity: 0, y: 14, filter: "blur(5px)" }}
-            animate={
-              isDoneTyping
-                ? { opacity: 1, y: 0, filter: "blur(0px)" }
-                : { opacity: 0, y: 14, filter: "blur(5px)" }
-            }
-            transition={{ duration: 0.7, delay: 0.18, ease: [0.16, 1, 0.3, 1] }}
-            className="text-base text-[var(--text-secondary)] font-normal leading-[1.75]"
-          >
-            Outside of systems engineering, I am grinding toward{" "}
-            <span className="text-[var(--text-strong)] font-medium">2000 Elo in chess</span>{" "}
-            (strictly in rapid time controls because my speed chess is hopeless),
-            or sitting with my guitar tracking lead lines in{" "}
-            <span className="text-[var(--text-strong)] font-medium">GarageBand</span>{" "}
-            around whatever spontaneous mood strikes.
-          </motion.p>
-
           {/* Editorial Quick Links Row (no repetitive boxes) */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={
               isDoneTyping ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }
             }
-            transition={{ duration: 0.6, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.6, delay: 0.18, ease: [0.16, 1, 0.3, 1] }}
             className="pt-3 flex flex-wrap items-center gap-x-5 gap-y-3 text-xs sm:text-sm font-mono text-[var(--text-secondary)]"
           >
             <a
