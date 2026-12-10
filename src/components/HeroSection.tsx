@@ -6,9 +6,8 @@ import HeroGuitar from "@/components/HeroGuitar";
 import { useTheme } from "@/components/ThemeProvider";
 
 const GREETING_SEGMENTS = [
-  { text: "Wassup. ", highlight: false },
-  { text: "Dheeraj", highlight: true },
-  { text: " Here.", highlight: false },
+  { text: "Dheeraj ", highlight: true },
+  { text: "Alamuri", highlight: false },
 ];
 
 const FULL_GREETING = GREETING_SEGMENTS.map((s) => s.text).join("");
@@ -20,11 +19,10 @@ const ROTATING_VIBES = [
   "LeetCode Knight (1919) · Systems & ML Engineering",
 ];
 
-// Humanized per-character cadence: crisp keystrokes with a natural breath after "Wassup."
+// Humanized per-character cadence: crisp keystrokes with a brief pause between first and last name
 const getKeystrokeDelay = (char: string, index: number): number => {
-  if (char === ".") return index < 9 ? 260 : 120;
-  if (char === " ") return 70;
-  return 40 + ((index * 19) % 26);
+  if (char === " ") return 140;
+  return 45 + ((index * 19) % 28);
 };
 
 export default function HeroSection() {
